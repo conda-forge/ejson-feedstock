@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.6.0"
+  version: "1.6.1"
 
 package:
   name: ejson
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/Shopify/ejson/archive//v${{ version }}.tar.gz
-  sha256: 6ca032ec72065b5e2a54102459b0024118aa695ed51fec13321ef510be2c77d8
+  sha256: 6b4c2b91525e355e454e0d306407f143dfe774964c63727a61c7ad0303b941fe
 
 build:
   number: 0
